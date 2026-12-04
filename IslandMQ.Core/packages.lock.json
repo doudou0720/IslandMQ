@@ -35,9 +35,9 @@
       },
       "Sisk.HttpServer": {
         "type": "Direct",
-        "requested": "[1.6.2, )",
-        "resolved": "1.6.2",
-        "contentHash": "6GlUd45aAleKPF8Z4tQCTTfwn9/dfFIMZ3RLpRdkioUayBtYBl3W4sqiMxAj+GCb88mkEbac3nZV0oan+IN1cg=="
+        "requested": "[1.7.1, )",
+        "resolved": "1.7.1",
+        "contentHash": "Suc9VMKRftcwOq4SXDdsVBOG8p57SCPNC7om+uccX8nrETtkXiWudycdNpAGe+kulIeH3vvlJbjAKe6QsEMDPA=="
       },
       "AsyncImageLoader.Avalonia": {
         "type": "Transitive",
